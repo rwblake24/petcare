@@ -1,0 +1,26 @@
+nav {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+nav h1 {
+  margin-right: 5vw;
+}
+
+nav a {
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+nav a.active {
+  text-decoration: underline;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.align-center {
+  align-items: center;
+}
